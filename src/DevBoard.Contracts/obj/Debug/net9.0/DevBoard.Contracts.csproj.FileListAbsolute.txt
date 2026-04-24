@@ -1,0 +1,11 @@
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Contracts\bin\Debug\net9.0\DevBoard.Contracts.deps.json
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Contracts\bin\Debug\net9.0\DevBoard.Contracts.dll
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Contracts\bin\Debug\net9.0\DevBoard.Contracts.pdb
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Contracts\obj\Debug\net9.0\DevBoard.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Contracts\obj\Debug\net9.0\DevBoard.Contracts.AssemblyInfoInputs.cache
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Contracts\obj\Debug\net9.0\DevBoard.Contracts.AssemblyInfo.cs
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Contracts\obj\Debug\net9.0\DevBoard.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Contracts\obj\Debug\net9.0\DevBoard.Contracts.dll
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Contracts\obj\Debug\net9.0\refint\DevBoard.Contracts.dll
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Contracts\obj\Debug\net9.0\DevBoard.Contracts.pdb
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Contracts\obj\Debug\net9.0\ref\DevBoard.Contracts.dll

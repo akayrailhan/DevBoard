@@ -1,0 +1,70 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "DevBoard.Infrastructure/1.0.0": {
+        "dependencies": {
+          "DevBoard.Application": "1.0.0",
+          "DevBoard.Domain": "1.0.0"
+        },
+        "runtime": {
+          "DevBoard.Infrastructure.dll": {}
+        }
+      },
+      "DevBoard.Application/1.0.0": {
+        "dependencies": {
+          "DevBoard.Contracts": "1.0.0",
+          "DevBoard.Domain": "1.0.0"
+        },
+        "runtime": {
+          "DevBoard.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "DevBoard.Contracts/1.0.0": {
+        "runtime": {
+          "DevBoard.Contracts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "DevBoard.Domain/1.0.0": {
+        "runtime": {
+          "DevBoard.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DevBoard.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DevBoard.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DevBoard.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DevBoard.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

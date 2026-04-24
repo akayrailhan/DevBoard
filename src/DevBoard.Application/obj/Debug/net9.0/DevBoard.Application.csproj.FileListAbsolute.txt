@@ -1,0 +1,17 @@
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Application\bin\Debug\net9.0\DevBoard.Application.deps.json
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Application\bin\Debug\net9.0\DevBoard.Application.dll
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Application\bin\Debug\net9.0\DevBoard.Application.pdb
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Application\bin\Debug\net9.0\DevBoard.Contracts.dll
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Application\bin\Debug\net9.0\DevBoard.Domain.dll
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Application\bin\Debug\net9.0\DevBoard.Domain.pdb
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Application\bin\Debug\net9.0\DevBoard.Contracts.pdb
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Application\obj\Debug\net9.0\DevBoard.Application.csproj.AssemblyReference.cache
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Application\obj\Debug\net9.0\DevBoard.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Application\obj\Debug\net9.0\DevBoard.Application.AssemblyInfoInputs.cache
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Application\obj\Debug\net9.0\DevBoard.Application.AssemblyInfo.cs
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Application\obj\Debug\net9.0\DevBoard.Application.csproj.CoreCompileInputs.cache
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Application\obj\Debug\net9.0\DevBoard.94B75C0D.Up2Date
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Application\obj\Debug\net9.0\DevBoard.Application.dll
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Application\obj\Debug\net9.0\refint\DevBoard.Application.dll
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Application\obj\Debug\net9.0\DevBoard.Application.pdb
+C:\Users\Ali Kayra\OneDrive\Masaüstü\JiraLite\src\DevBoard.Application\obj\Debug\net9.0\ref\DevBoard.Application.dll
